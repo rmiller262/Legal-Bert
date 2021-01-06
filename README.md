@@ -2,7 +2,8 @@
 language: en
 pipeline_tag: fill-mask
 tags:
-- legalwidget:
+- legal
+widget:
 - text: "The applicant submitted that her husband was subjected to treatment amounting to [MASK] whilst in the custody of police."
 ---
 
