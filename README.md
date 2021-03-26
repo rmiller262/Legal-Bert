@@ -1,6 +1,7 @@
 ---
 language: en
 pipeline_tag: fill-mask
+license: cc by-nc-sa 4.0
 thumbnail: https://i.ibb.co/p3kQ7Rw/Screenshot-2020-10-06-at-12-16-36-PM.png
 tags:
 - legal
