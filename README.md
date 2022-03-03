@@ -69,7 +69,7 @@ tokenizer = AutoTokenizer.from_pretrained("nlpaueb/legal-bert-base-uncased")
 model = AutoModel.from_pretrained("nlpaueb/legal-bert-base-uncased")
 ```
 
-## Use LEBAL-BERT variants as Language Models
+## Use LEGAL-BERT variants as Language Models
 
 | Corpus                             | Model                               | Masked token | Predictions  |
 | --------------------------------- | ---------------------------------- | ------------ | ------------ |
